@@ -1,0 +1,5 @@
+{
+  "name": "agent-dev-kit",
+  "description": "Bundles skills, agents, hooks, cmds",
+  "version": "0.1.0"
+}
